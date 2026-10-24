@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 178｜Diary Ink Mark: distils a photo into one tiny, private, logo-like memory mark — only a few shapes that keep the key outline, pose, direction or relationship — drawn as a naive diary doodle with wobbly hand-drawn contours, uneven pressure, repeated strokes and accidental gaps, in a single olive, moss or grey-green old-ink colour on warm white or paper beige. The mark stays very small in vast empty space, with at most a tiny frame or a few related marks and one light handwritten note, date or margin line. Not a polished icon, emoji, mascot or full illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-178 or asks for a tiny diary doodle, lo-fi ink mark, heta-uma or zine-style memory symbol from a photo.",
+  "short_description": "手账墨记：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白",
+  "zh-CN": {
+    "name": "手账墨记",
+    "tagline": "把照片压成一枚用旧墨水随手画下的小记号，像旧手账角落里的一笔。",
+    "look": "照片被大幅删减，只剩一个像小 logo 一样的私人记忆符号：几笔形体抓住最关键的轮廓、姿态、方向或人与物的关系，其余全部舍掉。线条是手写笔迹般的稚拙涂鸦，轻微摇晃、笔压不均、重复描线、局部漏白，不是光滑的图标线。颜色基本只有一种偏橄榄、苔藓或灰绿的旧墨水色，底是暖白、米白或极浅灰。记号很小，四周几乎全是空白，最多加一个小框或一两样关系元素，旁边只有一句很轻的手写笔记、日期或边注。",
+    "traits": [
+      "极小手账记号",
+      "摇晃手绘线",
+      "橄榄墨单色",
+      "私密 zine 感",
+      "极端留白"
+    ],
+    "good": [
+      "有一个清楚关系或姿态的瞬间：两个人牵手、一个人抱着猫、狗趴在窗边",
+      "带着私人回忆的小物和小景：一张车票、一杯咖啡、一把旧椅子、窗外的一棵树",
+      "想留作纪念、做成手账页、私人 zine 或安静壁纸的照片"
+    ],
+    "poor": [
+      "需要看清人物长相或保留大量细节的照片，这里只留几笔",
+      "想要全彩鲜艳、完整插画或热闹画面的需求",
+      "想做成商业 logo、标准 emoji、精致吉祥物或光滑矢量图标的需求"
+    ]
+  },
+  "en": {
+    "name": "Diary Ink Mark",
+    "tagline": "Distils your photo into one small mark doodled in old ink, like a quick sketch in the corner of a diary.",
+    "look": "Most of the photo is cut away, leaving a small, logo-like private memory mark: a few shapes that catch the key outline, pose, direction or relationship between people and things, and nothing more. The line is a naive, handwritten-feeling doodle that wobbles, varies in pressure, repeats itself and leaves small gaps, never a smooth icon line. There is basically one colour, an olive, moss or grey-green old-ink tone, on warm white, paper beige or very pale grey. The mark is tiny in an almost empty page, with at most a small box or one or two related marks, and just one light handwritten note, date or margin line beside it.",
+    "traits": [
+      "Tiny diary mark",
+      "Wobbly hand-drawn line",
+      "Single olive ink",
+      "Intimate zine feel",
+      "Extreme whitespace"
+    ],
+    "good": [
+      "Moments with one clear relationship or pose: two people holding hands, someone hugging a cat, a dog lying by a window",
+      "Small things and scenes with personal memories: a train ticket, a cup of coffee, an old chair, a tree outside the window",
+      "Photos you want to keep as a keepsake, a journal page, a personal zine or a quiet wallpaper"
+    ],
+    "poor": [
+      "Photos where faces must be recognisable or lots of detail kept, as only a few strokes remain",
+      "Requests for bright full colour, a complete illustration or a busy picture",
+      "Requests for a commercial logo, a standard emoji, a polished mascot or a slick vector icon"
+    ]
+  },
+  "ja": {
+    "name": "手帳の墨記",
+    "tagline": "写真を、古いインクでさっと描いた小さな印にまとめます。古い手帳の隅のひと筆のように。",
+    "look": "写真の大部分を思い切って削り、小さなロゴのような個人的な記憶の印だけを残します。いちばん大事な輪郭、姿勢、向き、人と物の関係を数筆の形でとらえ、それ以外はすべて捨てます。線は手書きの筆跡のような素朴な落書きで、少し揺れ、筆圧はむらがあり、なぞり直しや小さな途切れがあり、なめらかなアイコンの線にはしません。色は基本的に一色で、オリーブ、苔色、灰緑の古いインクの色、地は温かな白、生成り、ごく淡いグレーです。印はほとんど空白のページにごく小さく置かれ、小さな枠や関係を示す要素が一、二あるくらいで、そばには軽い手書きのひと言、日付、余白のメモがひとつ入るだけです。",
+    "traits": [
+      "ごく小さな手帳の印",
+      "揺れる手描き線",
+      "オリーブ色の単色インク",
+      "私的な ZINE の空気",
+      "極端な余白"
+    ],
+    "good": [
+      "関係や姿勢がひとつはっきりした瞬間：手をつなぐ二人、猫を抱く人、窓辺に寝そべる犬",
+      "個人的な思い出のある小物や小さな景色：切符、一杯のコーヒー、古い椅子、窓の外の木",
+      "記念に残したい、手帳のページ、私家版 ZINE、静かな壁紙にしたい写真"
+    ],
+    "poor": [
+      "顔立ちを見分けたい、細部を多く残したい写真（数筆しか残りません）",
+      "鮮やかなフルカラー、完成したイラスト、にぎやかな画面を求める場合",
+      "商業ロゴ、標準的な絵文字、作り込んだマスコット、なめらかなベクターアイコンを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "수첩 먹기록",
+    "tagline": "사진을 낡은 잉크로 쓱 그린 작은 표시 하나로 줄입니다. 오래된 다이어리 귀퉁이의 한 획처럼.",
+    "look": "사진의 대부분을 과감히 덜어 내고, 작은 로고 같은 개인적인 기억의 표시 하나만 남깁니다. 가장 중요한 윤곽, 자세, 방향, 사람과 물건의 관계를 몇 획의 형태로 잡고 나머지는 모두 버립니다. 선은 손글씨 같은 천진한 낙서로, 살짝 흔들리고 필압이 고르지 않으며 덧그린 획과 작은 틈이 있고, 매끈한 아이콘 선이 아닙니다. 색은 기본적으로 하나, 올리브, 이끼, 회녹색의 낡은 잉크 색이고 바탕은 따뜻한 흰색, 종이 미색, 아주 연한 회색입니다. 표시는 거의 빈 페이지에 아주 작게 놓이고, 많아야 작은 틀 하나나 관계를 보여 주는 요소 한두 개가 있으며, 곁에는 가벼운 손글씨 한마디, 날짜, 여백 메모 하나만 들어갑니다.",
+    "traits": [
+      "아주 작은 수첩 표시",
+      "흔들리는 손그림 선",
+      "올리브 단색 잉크",
+      "사적인 진(zine) 감성",
+      "극단적 여백"
+    ],
+    "good": [
+      "관계나 자세가 하나 분명한 순간: 손잡은 두 사람, 고양이를 안은 사람, 창가에 엎드린 강아지",
+      "개인적인 기억이 담긴 작은 물건과 풍경: 기차표, 커피 한 잔, 낡은 의자, 창밖의 나무",
+      "기념으로 남기거나 다이어리 페이지, 개인 진, 조용한 배경화면으로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "얼굴을 알아봐야 하거나 세부를 많이 남겨야 하는 사진(몇 획만 남습니다)",
+      "선명한 풀컬러, 완성된 일러스트, 북적이는 화면을 원하는 경우",
+      "상업 로고, 표준 이모지, 정교한 마스코트, 매끈한 벡터 아이콘을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "علامة حبر في دفتر",
+    "tagline": "يختزل صورتك في علامة صغيرة واحدة مخربشة بحبر قديم، كرسمة سريعة في زاوية دفتر يوميات.",
+    "look": "يُحذف معظم الصورة، فلا تبقى إلا علامة ذاكرة شخصية صغيرة تشبه الشعار: أشكال قليلة تلتقط أهم حدّ أو وضعية أو اتجاه أو علاقة بين الناس والأشياء، ولا شيء غير ذلك. الخط خربشة عفوية كأنها بخط اليد، ترتجف وتتفاوت في الضغط وتتكرر وتترك فجوات صغيرة، ولا تكون أبداً خط أيقونة أملس. لا يوجد في الأساس إلا لون واحد، حبر قديم بدرجة زيتونية أو طحلبية أو رمادية مخضرّة، على أبيض دافئ أو بيج ورقي أو رمادي فاتح جداً. العلامة صغيرة جداً في صفحة شبه فارغة، ومعها على الأكثر إطار صغير أو عنصر أو عنصران مرتبطان، ولا يجاورها إلا ملاحظة خفيفة واحدة بخط اليد أو تاريخ أو سطر في الهامش.",
+    "traits": [
+      "علامة يوميات صغيرة جداً",
+      "خط يدوي مرتجف",
+      "حبر زيتوني واحد",
+      "روح الزين الحميمة",
+      "فراغ شديد الاتساع"
+    ],
+    "good": [
+      "لحظات فيها علاقة أو وضعية واحدة واضحة: شخصان يمسكان أيدي بعضهما، شخص يحتضن قطة، كلب مستلقٍ قرب نافذة",
+      "أشياء ومشاهد صغيرة تحمل ذكريات شخصية: تذكرة قطار، فنجان قهوة، كرسي قديم، شجرة خارج النافذة",
+      "صور تريد الاحتفاظ بها تذكاراً أو صفحة في دفتر أو زيناً شخصياً أو خلفية هادئة"
+    ],
+    "poor": [
+      "صور يجب أن تُعرف فيها الوجوه أو تُحفظ تفاصيل كثيرة، إذ لا يبقى إلا ضربات قليلة",
+      "طلب ألوان كاملة زاهية أو رسم مكتمل أو صورة مزدحمة",
+      "طلب شعار تجاري أو رمز تعبيري قياسي أو تميمة مصقولة أو أيقونة متجهية ملساء"
+    ]
+  }
+}

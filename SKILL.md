@@ -1,6 +1,6 @@
 ---
 name: xxd-panel-178
-description: "Create XXD Panel 178 raster artwork: a faithful photograph paired with one tiny diary mark in wobbly olive ink on a nearly blank page. Accepts one image or a directory batch and supports top-bottom, left-right, design-only and four-device wallpaper outputs; multiple ratios or exact sizes; prompt-generated, user-exact or text-free typography. Use whenever the user invokes xxd-panel-178 or asks for this 手账墨记 style."
+description: "XXD Panel 178｜Diary Ink Mark: distils a photo into one tiny, private, logo-like memory mark — only a few shapes that keep the key outline, pose, direction or relationship — drawn as a naive diary doodle with wobbly hand-drawn contours, uneven pressure, repeated strokes and accidental gaps, in a single olive, moss or grey-green old-ink colour on warm white or paper beige. The mark stays very small in vast empty space, with at most a tiny frame or a few related marks and one light handwritten note, date or margin line. Not a polished icon, emoji, mascot or full illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-178 or asks for a tiny diary doodle, lo-fi ink mark, heta-uma or zine-style memory symbol from a photo."
 ---
 
 # XXD Panel 178
