@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 178"
-  short_description: "手账墨记：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白"
+  short_description: "苔绿小记号·稚拙线描·随手便签：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白"
   default_prompt: "Use $xxd-panel-178 to turn my photo into Diary Ink Mark artwork."

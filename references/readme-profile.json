@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 178｜Diary Ink Mark: distils a photo into one tiny, private, logo-like memory mark — only a few shapes that keep the key outline, pose, direction or relationship — drawn as a naive diary doodle with wobbly hand-drawn contours, uneven pressure, repeated strokes and accidental gaps, in a single olive, moss or grey-green old-ink colour on warm white or paper beige. The mark stays very small in vast empty space, with at most a tiny frame or a few related marks and one light handwritten note, date or margin line. Not a polished icon, emoji, mascot or full illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-178 or asks for a tiny diary doodle, lo-fi ink mark, heta-uma or zine-style memory symbol from a photo.",
-  "short_description": "手账墨记：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白",
+  "short_description": "苔绿小记号·稚拙线描·随手便签：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白",
   "zh-CN": {
-    "name": "手账墨记",
+    "name": "苔绿小记号·稚拙线描·随手便签",
+    "old_name": "手账墨记",
+    "open": "就像走神时在纸角画的小记号，几笔勾完，旁边再添半句话。整张纸空着大半。",
+    "points": [
+      {
+        "title": "壶、盖和字搭成一小团",
+        "text": "茶壶那张把茶水涂成深苔绿，旁边的壶盖留着白。手写字落在壶柄右上和壶盖上方的空白处。三样东西挨着凑成一小团，纸再空也不显得散。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "光留按弦的手就够了",
+        "text": "小提琴那张留了按弦的手、指板、琴弦和琴头，没画琴箱和琴弓。琴身省掉后，乐器缩成一小块，光靠手势就把拉琴交代清楚了。右侧两道弧线还带出了震动。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "新手常写「极简图标」，画出来太工整。换成「晃动手绘线、笔压不匀、局部漏白」，把主体缩成一小块。旁边再配半句手写字，拙气就出来了。",
+    "trick_prompt": "米白纸底单色旧绿墨手绘，省去背景，主体缩成一小块稚拙线描；线条晃动、笔压不匀、带漏白，四周大片留白，配手写短句。",
+    "when": "小物或者动作的照片：茶壶、看镜头的狗、按弦的手，或者远处的山脊。",
     "tagline": "把照片压成一枚用旧墨水随手画下的小记号，像旧手账角落里的一笔。",
     "look": "照片被大幅删减，只剩一个像小 logo 一样的私人记忆符号：几笔形体抓住最关键的轮廓、姿态、方向或人与物的关系，其余全部舍掉。线条是手写笔迹般的稚拙涂鸦，轻微摇晃、笔压不均、重复描线、局部漏白，不是光滑的图标线。颜色基本只有一种偏橄榄、苔藓或灰绿的旧墨水色，底是暖白、米白或极浅灰。记号很小，四周几乎全是空白，最多加一个小框或一两样关系元素，旁边只有一句很轻的手写笔记、日期或边注。",
     "traits": [
