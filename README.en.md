@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 178｜Diary Ink Mark
+# XXD Panel 178｜Moss-Green Mark · Childlike Line Drawing · Quick Sticky Note
 
 **Distils your photo into one small mark doodled in old ink, like a quick sketch in the corner of a diary.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It's like a little mark doodled in the corner of a page while your mind wanders: a few quick lines, then half a sentence beside it. Most of the page stays empty.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Pot, lid, and words in one small cluster"><br><strong>Pot, lid, and words in one small cluster</strong><br>In the teapot image, the tea is painted deep moss green, while the lid is left white. Handwritten words sit in the blank space above the lid and to the upper right of the handle. The three things gather into one small cluster, so the page still doesn't feel scattered despite all the empty space.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The fretting hand does the job"><br><strong>The fretting hand does the job</strong><br>In the violin image, only the fretting hand, fingerboard, strings, and scroll remain; there's no body or bow. With the body left out, the instrument becomes a small patch, and the hand gesture alone tells you it's being played. Two curved lines on the right suggest vibration.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners often write “minimalist icon”, and the result comes out too tidy. Try “wobbly hand-drawn lines, uneven pressure, a few gaps of bare paper” instead, and shrink the subject to a small patch. Add half a handwritten sentence beside it, and that awkward charm appears.
+
+Copy this line:
+
+> A monochrome hand-drawn image in aged moss-green ink on an off-white paper background, with no background details. Keep the main subject small and simply drawn, with wobbly lines, uneven pressure, and a few gaps of bare paper. Leave lots of open space around it and add a short handwritten phrase.
+
+**When to use it:** Photos of a small object or an action: a teapot, a dog looking at the camera, a hand pressing strings, or a distant mountain ridge.
+
+**Formerly:** Diary Ink Mark<br>**Keywords:** Tiny diary mark · Wobbly hand-drawn line · Single olive ink · Intimate zine feel · Extreme whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 178 prompt.
 
-- **What it looks like:** Most of the photo is cut away, leaving a small, logo-like private memory mark: a few shapes that catch the key outline, pose, direction or relationship between people and things, and nothing more. The line is a naive, handwritten-feeling doodle that wobbles, varies in pressure, repeats itself and leaves small gaps, never a smooth icon line. There is basically one colour, an olive, moss or grey-green old-ink tone, on warm white, paper beige or very pale grey. The mark is tiny in an almost empty page, with at most a small box or one or two related marks, and just one light handwritten note, date or margin line beside it.
-- **Keywords:** Tiny diary mark · Wobbly hand-drawn line · Single olive ink · Intimate zine feel · Extreme whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

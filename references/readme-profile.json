@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 178｜Diary Ink Mark: distils a photo into one tiny, private, logo-like memory mark — only a few shapes that keep the key outline, pose, direction or relationship — drawn as a naive diary doodle with wobbly hand-drawn contours, uneven pressure, repeated strokes and accidental gaps, in a single olive, moss or grey-green old-ink colour on warm white or paper beige. The mark stays very small in vast empty space, with at most a tiny frame or a few related marks and one light handwritten note, date or margin line. Not a polished icon, emoji, mascot or full illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-178 or asks for a tiny diary doodle, lo-fi ink mark, heta-uma or zine-style memory symbol from a photo.",
+  "skill_description": "XXD Panel 178｜Moss-Green Mark · Childlike Line Drawing · Quick Sticky Note: distils a photo into one tiny, private, logo-like memory mark — only a few shapes that keep the key outline, pose, direction or relationship — drawn as a naive diary doodle with wobbly hand-drawn contours, uneven pressure, repeated strokes and accidental gaps, in a single olive, moss or grey-green old-ink colour on warm white or paper beige. The mark stays very small in vast empty space, with at most a tiny frame or a few related marks and one light handwritten note, date or margin line. Not a polished icon, emoji, mascot or full illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-178 or asks for a tiny diary doodle, lo-fi ink mark, heta-uma or zine-style memory symbol from a photo. Formerly Diary Ink Mark.",
   "short_description": "苔绿小记号·稚拙线描·随手便签：把照片压成一枚橄榄绿墨水画的、小小摇晃的私人手账记号，四周几乎全是空白",
   "zh-CN": {
     "name": "苔绿小记号·稚拙线描·随手便签",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Diary Ink Mark",
+    "name": "Moss-Green Mark · Childlike Line Drawing · Quick Sticky Note",
+    "old_name": "Diary Ink Mark",
+    "open": "It's like a little mark doodled in the corner of a page while your mind wanders: a few quick lines, then half a sentence beside it. Most of the page stays empty.",
+    "points": [
+      {
+        "title": "Pot, lid, and words in one small cluster",
+        "text": "In the teapot image, the tea is painted deep moss green, while the lid is left white. Handwritten words sit in the blank space above the lid and to the upper right of the handle. The three things gather into one small cluster, so the page still doesn't feel scattered despite all the empty space.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "The fretting hand does the job",
+        "text": "In the violin image, only the fretting hand, fingerboard, strings, and scroll remain; there's no body or bow. With the body left out, the instrument becomes a small patch, and the hand gesture alone tells you it's being played. Two curved lines on the right suggest vibration.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Beginners often write “minimalist icon”, and the result comes out too tidy. Try “wobbly hand-drawn lines, uneven pressure, a few gaps of bare paper” instead, and shrink the subject to a small patch. Add half a handwritten sentence beside it, and that awkward charm appears.",
+    "trick_prompt": "A monochrome hand-drawn image in aged moss-green ink on an off-white paper background, with no background details. Keep the main subject small and simply drawn, with wobbly lines, uneven pressure, and a few gaps of bare paper. Leave lots of open space around it and add a short handwritten phrase.",
+    "when": "Photos of a small object or an action: a teapot, a dog looking at the camera, a hand pressing strings, or a distant mountain ridge.",
     "tagline": "Distils your photo into one small mark doodled in old ink, like a quick sketch in the corner of a diary.",
     "look": "Most of the photo is cut away, leaving a small, logo-like private memory mark: a few shapes that catch the key outline, pose, direction or relationship between people and things, and nothing more. The line is a naive, handwritten-feeling doodle that wobbles, varies in pressure, repeats itself and leaves small gaps, never a smooth icon line. There is basically one colour, an olive, moss or grey-green old-ink tone, on warm white, paper beige or very pale grey. The mark is tiny in an almost empty page, with at most a small box or one or two related marks, and just one light handwritten note, date or margin line beside it.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "手帳の墨記",
-    "tagline": "写真を、古いインクでさっと描いた小さな印にまとめます。古い手帳の隅のひと筆のように。",
+    "name": "苔色の小さな印・素朴な線描・走り書きのメモ",
+    "old_name": "手帳の墨記",
+    "open": "ぼんやりしているとき、紙の隅に描く小さな印のようです。数筆で描き上げ、横にひと言添えます。紙の大半は空白のままです。",
+    "points": [
+      {
+        "title": "急須とふた、文字がひとかたまり",
+        "text": "急須の絵では、お茶を濃い苔色に塗り、横のふたは白く残しています。手書きの文字は、取っ手の右上と、ふたより上の空白に置いてあります。3つが寄り添ってひとかたまりになり、紙が広く空いていても散らかった印象になりません。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "弦を押さえる手だけで伝わる",
+        "text": "バイオリンの絵では、弦を押さえる手と指板、弦、スクロールを残し、胴と弓は描いていません。胴を省くと楽器が小さくまとまり、手の形だけで演奏の様子が伝わります。右側の2本の弧も、振動を表しています。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "初心者は「ミニマルなアイコン」と書きがちですが、描くと整いすぎてしまいます。「揺れる手描きの線、筆圧のムラ、ところどころの塗り残し」と指定し、モチーフを小さくまとめます。横に手書きのひと言を添えると、素朴な味が出ます。",
+    "trick_prompt": "生成りの紙に、単色のくすんだ緑色のインクで手描き。背景は省き、モチーフを小さな素朴な線描にまとめる。線は揺れ、筆圧にムラがあり、ところどころ塗り残す。周囲に大きな余白を取り、短い手書きの文を添える。",
+    "when": "小物や動作を写した写真に向いています。急須、カメラ目線の犬、弦を押さえる手、遠くの山並みなどです。",
+    "tagline": "写真を、古いインクでさっと描いた小さな印にまとめます。古い手帳の隅に描いたひと筆のようです。",
     "look": "写真の大部分を思い切って削り、小さなロゴのような個人的な記憶の印だけを残します。いちばん大事な輪郭、姿勢、向き、人と物の関係を数筆の形でとらえ、それ以外はすべて捨てます。線は手書きの筆跡のような素朴な落書きで、少し揺れ、筆圧はむらがあり、なぞり直しや小さな途切れがあり、なめらかなアイコンの線にはしません。色は基本的に一色で、オリーブ、苔色、灰緑の古いインクの色、地は温かな白、生成り、ごく淡いグレーです。印はほとんど空白のページにごく小さく置かれ、小さな枠や関係を示す要素が一、二あるくらいで、そばには軽い手書きのひと言、日付、余白のメモがひとつ入るだけです。",
     "traits": [
-      "ごく小さな手帳の印",
-      "揺れる手描き線",
+      "極小の手帳の印",
+      "揺れる手描きの線",
       "オリーブ色の単色インク",
-      "私的な ZINE の空気",
+      "自主制作のジンのような親密さ",
       "極端な余白"
     ],
     "good": [
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "수첩 먹기록",
-    "tagline": "사진을 낡은 잉크로 쓱 그린 작은 표시 하나로 줄입니다. 오래된 다이어리 귀퉁이의 한 획처럼.",
+    "name": "이끼빛 작은 표식 · 어설픈 선화 · 손글씨 쪽지",
+    "old_name": "수첩 먹기록",
+    "open": "딴생각하다 종이 귀퉁이에 끄적인 작은 표시 같아요. 몇 획으로 그려 내고 옆에 짧은 말 반 마디를 덧붙여요. 종이의 대부분은 비어 있어요.",
+    "points": [
+      {
+        "title": "주전자와 뚜껑, 글씨가 한데 모인 모습",
+        "text": "주전자 그림은 찻물을 짙은 이끼빛으로 칠하고, 옆의 뚜껑은 하얗게 비워 뒀어요. 손글씨는 주전자 손잡이 오른쪽 위와 뚜껑 위쪽의 빈자리에 놓였어요. 세 가지가 바짝 모여 작은 덩어리를 이루니 종이가 넓게 비어 있어도 허전해 보이지 않아요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "현을 짚는 손만 남겨도 충분해요",
+        "text": "바이올린 그림에는 현을 짚는 손과 지판, 현, 스크롤만 남겼어요. 몸통과 활은 그리지 않았죠. 몸통을 생략하니 악기가 작은 덩어리로 줄고, 손짓만으로도 연주하는 모습이 또렷해요. 오른쪽의 두 곡선은 떨림도 나타내요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "초보자는 '미니멀 아이콘'이라고 쓰곤 하는데, 그러면 그림이 너무 반듯하게 나와요. '흔들리는 손그림 선, 고르지 않은 필압, 부분적으로 끊겨 바탕이 드러나는 선'으로 바꾸고 대상을 작은 한 덩어리로 줄여 보세요. 옆에 짧은 손글씨를 더하면 서툰 느낌이 살아나요.",
+    "trick_prompt": "미색 종이 바탕, 단색의 낡은 녹색 잉크로 손그림, 배경 생략, 대상을 작은 한 덩어리의 어설픈 선화로 축소; 흔들리는 선, 고르지 않은 필압, 부분적으로 바탕이 드러나는 선, 사방에 넓은 여백, 짧은 손글씨 문장.",
+    "when": "작은 물건이나 동작이 담긴 사진에 잘 맞아요. 찻주전자, 카메라를 보는 개, 현을 짚는 손, 또는 멀리 보이는 산등성이처럼요.",
+    "tagline": "사진을 오래된 잉크로 툭 그린 작은 표시 하나로 줄여, 오래된 다이어리 귀퉁이에 툭 남긴 한 획처럼 보여요.",
     "look": "사진의 대부분을 과감히 덜어 내고, 작은 로고 같은 개인적인 기억의 표시 하나만 남깁니다. 가장 중요한 윤곽, 자세, 방향, 사람과 물건의 관계를 몇 획의 형태로 잡고 나머지는 모두 버립니다. 선은 손글씨 같은 천진한 낙서로, 살짝 흔들리고 필압이 고르지 않으며 덧그린 획과 작은 틈이 있고, 매끈한 아이콘 선이 아닙니다. 색은 기본적으로 하나, 올리브, 이끼, 회녹색의 낡은 잉크 색이고 바탕은 따뜻한 흰색, 종이 미색, 아주 연한 회색입니다. 표시는 거의 빈 페이지에 아주 작게 놓이고, 많아야 작은 틀 하나나 관계를 보여 주는 요소 한두 개가 있으며, 곁에는 가벼운 손글씨 한마디, 날짜, 여백 메모 하나만 들어갑니다.",
     "traits": [
-      "아주 작은 수첩 표시",
+      "아주 작은 다이어리 표시",
       "흔들리는 손그림 선",
-      "올리브 단색 잉크",
-      "사적인 진(zine) 감성",
-      "극단적 여백"
+      "올리브 잉크 단색",
+      "사적인 독립 소식지 분위기",
+      "극단적인 여백"
     ],
     "good": [
       "관계나 자세가 하나 분명한 순간: 손잡은 두 사람, 고양이를 안은 사람, 창가에 엎드린 강아지",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "علامة حبر في دفتر",
-    "tagline": "يختزل صورتك في علامة صغيرة واحدة مخربشة بحبر قديم، كرسمة سريعة في زاوية دفتر يوميات.",
+    "name": "علامة صغيرة بأخضر الطحالب · رسم خطي طفولي · ورقة ملاحظات سريعة",
+    "old_name": "علامة حبر في دفتر",
+    "open": "كأنها علامة صغيرة تُرسم عند شرود الذهن في زاوية الورقة: بضع ضربات بالقلم، ثم نصف جملة إلى جوارها. يظل معظم الورق فارغاً.",
+    "points": [
+      {
+        "title": "إبريق وغطاء وكلمات في كتلة صغيرة",
+        "text": "في صورة إبريق الشاي، لُوّن الشاي بالأخضر الطحلبي الداكن، وبقي غطاء الإبريق أبيضَ. كُتبت الكلمات بخط اليد في الفراغ أعلى المقبض إلى اليمين، وفوق الغطاء. تتقارب الأشياء الثلاثة لتكوّن كتلة صغيرة، فلا تبدو الورقة مبعثرة رغم اتساع المساحة الفارغة.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "يكفي أن تبقى اليد التي تضغط على الأوتار",
+        "text": "في صورة الكمان، بقيت اليد التي تضغط على الأوتار ولوحة الأصابع والأوتار ورأس الكمان، ولم يُرسم جسم الكمان ولا القوس. بعد حذف جسمه، صغرت الآلة إلى كتلة صغيرة، وتكفي حركة اليد لتوضيح العزف. كما أن الخطين المنحنيين على اليمين يوحيان بالاهتزاز.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "غالباً ما يكتب المبتدئ «أيقونة بسيطة»، فتبدو الرسمة مرتبة أكثر من اللازم. استبدل ذلك بـ«خطوط مرسومة يدوياً ومتذبذبة، ضغط قلم غير متساوٍ، ومواضع تنقطع فيها الخطوط»، وصغّر العنصر الرئيسي ليشغل مساحة صغيرة. أضف إلى جواره نصف جملة مكتوبة بخط اليد، فتظهر عفوية الرسم.",
+    "trick_prompt": "خلفية ورقية بلون أبيض مائل إلى البيج، رسم يدوي بحبر أخضر قديم أحادي اللون، بلا خلفية، العنصر الرئيسي صغير كرسمة خطية طفولية؛ خطوط متمايلة، ضغط قلم غير متساوٍ وانقطاعات تكشف لون الورق، فراغ واسع حوله، مع جملة قصيرة مكتوبة بخط اليد.",
+    "when": "صور لأشياء صغيرة أو لحركة: إبريق شاي، كلب ينظر إلى الكاميرا، يد تضغط على الأوتار، أو سلسلة جبلية بعيدة.",
+    "tagline": "يحوّل الصورة إلى علامة صغيرة واحدة مرسومة على عجل بحبر قديم، كخربشة في زاوية دفتر يوميات.",
     "look": "يُحذف معظم الصورة، فلا تبقى إلا علامة ذاكرة شخصية صغيرة تشبه الشعار: أشكال قليلة تلتقط أهم حدّ أو وضعية أو اتجاه أو علاقة بين الناس والأشياء، ولا شيء غير ذلك. الخط خربشة عفوية كأنها بخط اليد، ترتجف وتتفاوت في الضغط وتتكرر وتترك فجوات صغيرة، ولا تكون أبداً خط أيقونة أملس. لا يوجد في الأساس إلا لون واحد، حبر قديم بدرجة زيتونية أو طحلبية أو رمادية مخضرّة، على أبيض دافئ أو بيج ورقي أو رمادي فاتح جداً. العلامة صغيرة جداً في صفحة شبه فارغة، ومعها على الأكثر إطار صغير أو عنصر أو عنصران مرتبطان، ولا يجاورها إلا ملاحظة خفيفة واحدة بخط اليد أو تاريخ أو سطر في الهامش.",
     "traits": [
-      "علامة يوميات صغيرة جداً",
-      "خط يدوي مرتجف",
-      "حبر زيتوني واحد",
-      "روح الزين الحميمة",
-      "فراغ شديد الاتساع"
+      "علامة صغيرة في دفتر يوميات",
+      "خطوط يدوية متمايلة",
+      "حبر زيتوني أحادي اللون",
+      "طابع حميمي لمجلة زين مستقلة",
+      "فراغ واسع للغاية"
     ],
     "good": [
       "لحظات فيها علاقة أو وضعية واحدة واضحة: شخصان يمسكان أيدي بعضهما، شخص يحتضن قطة، كلب مستلقٍ قرب نافذة",
